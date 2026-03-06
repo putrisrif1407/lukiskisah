@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lukis Kisah | Premium Wedding Content Creator Bandung</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        slateDark: '#0f172a', // Slate 900
+                        slateDarker: '#020617', // Slate 950
+                        gold: '#D4AF37',
+                        goldLight: '#F3E5AB',
+                        goldDark: '#AA8C2C',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #020617;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 4px;
+        }
+        
+        /* Fade In Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gold Gradient Text */
+        .text-gradient-gold {
+            background: linear-gradient(to right, #F3E5AB, #D4AF37, #AA8C2C);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Gold Button Hover */
+        .btn-gold {
+            background: linear-gradient(135deg, #D4AF37 0%, #AA8C2C 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 100%);
+        }
+
+        /* Hero Overlay */
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(2, 6, 23, 0.4) 0%, rgba(2, 6, 23, 0.9) 100%);
+        }
+    </style>
+</head>
+<body class="bg-slateDarker text-gray-200 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-slateDarker/90 backdrop-blur-md border-b border-gold/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="font-serif text-2xl font-bold text-gradient-gold tracking-wider">LUKIS KISAH</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-sm uppercase tracking-widest text-gray-300 hover:text-gold transition-colors duration-300">Tentang</a>
+                    <a href="#services" class="text-sm uppercase tracking-widest text-gray-300 hover:text-gold transition-colors duration-300">Layanan</a>
+                    <a href="#promo" class="text-sm uppercase tracking-widest text-gray-300 hover:text-gold transition-colors duration-300">Promo</a>
+                    <a href="#testimonials" class="text-sm uppercase tracking-widest text-gray-300 hover:text-gold transition-colors duration-300">Testimoni</a>
+                </div>
+                <div class="hidden md:block">
+                    <a href="https://wa.me/6287788024731?text=Halo%20Lukis%20Kisah,%20saya%20tertarik%20dengan%20jasa%20Wedding%20Content%20Creator." target="_blank" class="px-6 py-2 border border-gold text-gold rounded-full text-sm font-medium hover:bg-gold hover:text-slateDarker transition-all duration-300">Hubungi Kami</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-gold hover:text-goldLight focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=2000" alt="Wedding Background" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        
+        <!-- Content -->
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto reveal mt-16">
+            <p class="text-gold tracking-[0.2em] text-sm md:text-base uppercase mb-4 font-medium">Bandung Wedding Content Creator</p>
+            <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+                Abadikan <span class="text-gradient-gold italic">Setiap Emosi</span> di Hari Bahagiamu.
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                Dapatkan video Reels & TikTok sinematik dan estetik di hari pernikahanmu. <br class="hidden md:block"/>Tanpa menunggu berbulan-bulan, siap diunggah di hari yang sama.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="https://wa.me/6287788024731?text=Halo%20Lukis%20Kisah,%20saya%20ingin%20konsultasi%20untuk%20pernikahan%20saya." target="_blank" class="btn-gold text-slateDarker font-semibold px-8 py-4 rounded-full w-full sm:w-auto text-center flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp text-xl"></i> Konsultasi Gratis
+                </a>
+                <a href="https://drive.google.com/drive/folders/1h9Q365sMxFDZep8Foz9n8_4eG27TOkYM?usp=drive_link" class="px-8 py-4 rounded-full border border-gray-400 text-gray-300 hover:border-gold hover:text-gold transition-all duration-300 w-full sm:w-auto text-center">
+                    Lihat Portofolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-slateDark relative border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="reveal relative">
+                    <div class="absolute -inset-4 border border-gold/30 rounded-lg transform translate-x-4 translate-y-4"></div>
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=800" alt="Wedding Detail" class="rounded-lg relative z-10 shadow-2xl">
+                </div>
+                <div class="reveal">
+                    <h2 class="font-serif text-3xl md:text-5xl font-bold mb-6 text-white">Kenapa Butuh <span class="text-gradient-gold">Content Creator</span>?</h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Fotografer dan videografer utama Anda fokus pada momen formal dan cinematic berdurasi panjang. Tapi siapa yang mengabadikan momen di balik layar (BTS), tren TikTok, dan transisi Reels yang sedang viral secara real-time?
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        <b>Lukis Kisah</b> hadir di Bandung sebagai "Bestie" Anda di hari H. Kami menangkap momen mentah, tawa jujur, dan air mata haru dalam format vertikal yang siap memukau followers Anda di media sosial, <i>kurang dari 24 jam!</i>
+                    </p>
+                    
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold"></i>
+                            <span>Pengambilan gambar 100% menggunakan iPhone 14 Plus.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold"></i>
+                            <span>Semua file mentah (Raw) dikirim di hari yang sama.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-gold"></i>
+                            <span>Reels/TikTok diedit estetik siap posting.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Section (Penawaran Khusus) -->
+    <section id="promo" class="py-20 bg-slateDarker relative overflow-hidden">
+        <!-- Decor -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-gold/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-gold/5 rounded-full blur-3xl"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center reveal">
+            <div class="border border-gold/30 rounded-2xl p-8 md:p-12 bg-slateDark/50 backdrop-blur-sm relative shadow-2xl">
+                <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-slateDarker px-4">
+                    <span class="text-gold font-serif italic text-xl">Penawaran Spesial</span>
+                </div>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4 text-white">Promo Intimate Wedding <span class="text-gold">Bandung</span></h2>
+                <p class="text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed">
+                    Booking jadwal pernikahan Anda bulan ini dan dapatkan <b>Potongan Harga 20%</b> untuk semua paket, ditambah <b>GRATIS 1 Video Reels Pre-Wedding</b> khusus area Bandung & Lembang.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                    <div class="text-center">
+                        <p class="text-gray-500 line-through text-sm">Mulai dari Rp 250.000</p>
+                        <p class="text-3xl font-bold text-gradient-gold">Rp 150.000</p>
+                    </div>
+                    <div class="hidden sm:block w-px h-12 bg-gold/30"></div>
+                    <a href="https://wa.me/6287788024731?text=Halo%20Lukis%20Kisah,%20saya%20mau%20klaim%20Promo%20Intimate%20Wedding%20diskon%2020%25." target="_blank" class="btn-gold text-slateDarker font-semibold px-8 py-3 rounded-full flex items-center gap-2">
+                        <i class="fas fa-ticket-alt"></i> Klaim Promo Sekarang
+                    </a>
+                </div>
+                <p class="text-xs text-gray-500 mt-6">*Slot terbatas hanya untuk 5 pasangan bulan ini.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Portfolio Peek -->
+    <section id="services" class="py-24 bg-slateDark relative border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <p class="text-gold tracking-widest text-sm uppercase mb-2">Layanan Kami</p>
+                <h2 class="font-serif text-4xl font-bold text-white">Apa yang Kami Lakukan?</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group relative overflow-hidden rounded-xl reveal">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&q=80&w=800" alt="Preparation" class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slateDarker via-slateDarker/50 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-xl font-serif text-gold mb-2">Morning Prep & Details</h3>
+                        <p class="text-sm text-gray-300">Menangkap estetika gaun, cincin, dan momen candid bersama bridesmaids.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="group relative overflow-hidden rounded-xl reveal" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&q=80&w=800" alt="Ceremony" class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slateDarker via-slateDarker/50 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-xl font-serif text-gold mb-2">Holy Matrimony / Akad</h3>
+                        <p class="text-sm text-gray-300">Fokus pada emosi, janji suci, dan reaksi keluarga dari sudut pandang estetik.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="group relative overflow-hidden rounded-xl reveal" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=800" alt="Reception" class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slateDarker via-slateDarker/50 to-transparent flex flex-col justify-end p-6">
+                        <h3 class="text-xl font-serif text-gold mb-2">Reception & Transitions</h3>
+                        <p class="text-sm text-gray-300">Video transisi gaun, kemeriahan pesta, dan tren TikTok kekinian bersama tamu.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials (Social Proof) -->
+    <section id="testimonials" class="py-24 bg-slateDarker">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <p class="text-gold tracking-widest text-sm uppercase mb-2">Kisah Klien Kami</p>
+                <h2 class="font-serif text-4xl font-bold text-white">Apa Kata Mereka?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testi 1 -->
+                <div class="bg-slateDark p-8 rounded-2xl border border-white/5 reveal relative">
+                    <i class="fas fa-quote-left text-4xl text-gold/20 absolute top-6 right-6"></i>
+                    <div class="flex text-gold mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"Parah sih Lukis Kisah! Hasil videonya estetik banget. Besok pagi setelah acara, videonya udah pada jadi dan langsung aku post. Banyak banget temen yang nanya pake vendor apa."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-serif text-gold font-bold">A</div>
+                        <div>
+                            <h4 class="text-white font-medium">Anisa & Ridwan</h4>
+                            <p class="text-xs text-gold">Gedong Putih, Bandung</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testi 2 -->
+                <div class="bg-slateDark p-8 rounded-2xl border border-white/5 reveal relative" style="transition-delay: 100ms;">
+                    <i class="fas fa-quote-left text-4xl text-gold/20 absolute top-6 right-6"></i>
+                    <div class="flex text-gold mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"Sangat ngebantu buat aku yang males ribet mikirin konten di hari H. Timnya asik banget kayak temen sendiri, ngarahin gayanya natural, ga kaku sama sekali."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-serif text-gold font-bold">M</div>
+                        <div>
+                            <h4 class="text-white font-medium">Michelle & David</h4>
+                            <p class="text-xs text-gold">Graha Pindad, Bandung</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testi 3 -->
+                <div class="bg-slateDark p-8 rounded-2xl border border-white/5 reveal relative" style="transition-delay: 200ms;">
+                    <i class="fas fa-quote-left text-4xl text-gold/20 absolute top-6 right-6"></i>
+                    <div class="flex text-gold mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"Worth every penny! Puluhan raw files dikirim hari itu juga. Editannya transisi jedag-jedug sama yg cinematic smooth dapet semua. Recommended buat pengantin Gen-Z!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center font-serif text-gold font-bold">F</div>
+                        <div>
+                            <h4 class="text-white font-medium">Fahira & Dika</h4>
+                            <p class="text-xs text-gold">Pine Hill, Cibodas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="py-20 bg-gradient-to-br from-slateDark to-slateDarker border-t border-gold/20">
+        <div class="max-w-4xl mx-auto px-4 text-center reveal">
+            <h2 class="font-serif text-3xl md:text-5xl font-bold text-white mb-6">Mari Lukis Kisah Bahagiamu Bersama Kami</h2>
+            <p class="text-gray-400 mb-10">Jadwal kami sangat terbatas setiap bulannya. Amankan tanggal bahagiamu sekarang dan konsultasikan impian konten pernikahanmu kepada kami.</p>
+            <a href="https://wa.me/6287788024731?text=Halo%20Lukis%20Kisah,%20saya%20ingin%20mengamankan%20tanggal%20pernikahan%20saya%20untuk%20jasa%20Content%20Creator." target="_blank" class="btn-gold text-slateDarker font-semibold px-10 py-4 rounded-full inline-flex items-center gap-2 text-lg">
+                <i class="fab fa-whatsapp text-2xl"></i> Hubungi via WhatsApp
+            </a>
+            <p class="mt-6 text-sm text-gray-500">Fast Response: 0877-8802-4731</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slateDarker py-10 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-center md:text-left">
+                <span class="font-serif text-xl font-bold text-gradient-gold">LUKIS KISAH</span>
+                <p class="text-gray-500 text-sm mt-2">Premium Wedding Content Creator Based in Bandung.</p>
+            </div>
+            <div class="flex space-x-6">
+                <a href="https://instagram.com/lukiskisah.wcc" class="text-gray-400 hover:text-gold transition-colors text-xl"><i class="fab fa-instagram"></i></a>
+                <a href="https://tiktok.com/@lukiskisah.wcc" class="text-gray-400 hover:text-gold transition-colors text-xl"><i class="fab fa-tiktok"></i></a>
+                <a href="https://wa.me/6287788024731" target="_blank" class="text-gray-400 hover:text-gold transition-colors text-xl"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="text-gray-600 text-sm">
+                &copy; Lukis Kisah. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6287788024731?text=Halo%20Lukis%20Kisah,%20saya%20ingin%20bertanya%20seputar%20pricelist." target="_blank" 
+       class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg hover:scale-110 transition-transform duration-300 z-50 group">
+        <i class="fab fa-whatsapp"></i>
+        <!-- Ripple Effect -->
+        <span class="absolute inset-0 rounded-full border-2 border-[#25D366] animate-ping opacity-75"></span>
+        <!-- Tooltip -->
+        <span class="absolute right-16 bg-slateDark text-white text-sm px-3 py-1.5 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap border border-white/10 shadow-xl pointer-events-none">
+            Chat via WhatsApp
+        </span>
+    </a>
+
+    <!-- Scroll Animation Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                const elementVisible = 100;
+
+                reveals.forEach((reveal) => {
+                    const elementTop = reveal.getBoundingClientRect().top;
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveal.classList.add('active');
+                    }
+                });
+            };
+
+            window.addEventListener('scroll', revealOnScroll);
+            revealOnScroll(); // Trigger once on load
+        });
+    </script>
+</body>
+</html>
